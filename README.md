@@ -1,4 +1,4 @@
-# ICY
+# NANNO
 
 A small desk pet I am building on an Arduino Nano clone. It has an OLED face that blinks, looks happy and chirps when I touch it.
 
@@ -8,14 +8,14 @@ I wanted a small physical companion on my desk that reacts to me. I wanted to bu
 
 ## Solution
 
-ICY is an Arduino Nano driving a 1.3" OLED face. The face blinks on its own, turns happy and chirps when I touch the pad. Motion and a clock come next.
+NANNO is an Arduino Nano driving a 1.3" OLED face. The face blinks on its own, turns happy and chirps when I touch the pad. Motion and a clock come next.
 
 ## Features (version 1, working)
 
 - Round open eyes on the OLED, blinking every 3 seconds
 - Touch pad: the eyes change to happy triangle shapes while I am touching it
 - Two-note chirp (1.8 kHz then 2.6 kHz) through a passive buzzer, once per touch. I use edge detection (a `wasTouched` flag) so it does not chirp on every loop
-- The 3 second blink wait checks the touch pad every 100 ms, so ICY still reacts during the wait
+- The 3 second blink wait checks the touch pad every 100 ms, so NANNO still reacts during the wait
 - The OLED is drawn in U8g2 page mode so it fits in the Nano's 2 KB of RAM
 - Contrast set low (40) to reduce OLED burn-in
 
@@ -32,7 +32,7 @@ Total spent so far: about Rs 3260. Full list with sellers and notes: [docs/compo
 
 ## Wiring
 
-![ICY wiring diagram](hardware/wiring-diagram.svg)
+![NANNO wiring diagram](hardware/wiring-diagram.svg)
 
 Pin by pin details and breadboard hole positions: [docs/wiring.md](docs/wiring.md)
 
@@ -79,7 +79,7 @@ All the errors I hit and how I fixed them are in [docs/build-log.md](docs/build-
 
 ## Roadmap
 
-Next up: the MPU6050 for dizzy eyes when ICY is picked up or shaken, and the DS3231 for a clock and a night sleep mode. After that, pet needs, a perfboard and a 3D printed case. Full list: [docs/roadmap.md](docs/roadmap.md)
+Next up: the MPU6050 for dizzy eyes when NANNO is picked up or shaken, and the DS3231 for a clock and a night sleep mode. After that, pet needs, a perfboard and a 3D printed case. Full list: [docs/roadmap.md](docs/roadmap.md)
 
 ## Media
 
