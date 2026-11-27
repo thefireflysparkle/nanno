@@ -1,0 +1,14 @@
+# Arduino build output
+build/
+*.hex
+*.elf
+*.bin
+*.eep
+*.map
+*.o
+*.a
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

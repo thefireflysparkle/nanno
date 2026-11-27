@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 640" width="920" height="640" font-family="Arial, Helvetica, sans-serif">
+  <title>ICY wiring, top view</title>
+  <defs>
+    <pattern id="holes" x="112.5" y="292.5" width="15" height="15" patternUnits="userSpaceOnUse">
+      <rect x="5.5" y="5.5" width="4" height="4" fill="#9a9a9a"/>
+    </pattern>
+  </defs>
+
+  <rect width="920" height="640" fill="#ffffff"/>
+  <text x="20" y="26" font-size="18" font-weight="bold" fill="#222">ICY wiring (top view, not to scale)</text>
+
+  <!-- ===== Breadboard ===== -->
+  <rect x="100" y="270" width="470" height="205" rx="6" fill="#f4f1ea" stroke="#bdb6a6"/>
+  <!-- centre groove -->
+  <rect x="100" y="370" width="470" height="15" fill="#e2ddd0"/>
+  <!-- highlighted rows (top half a-e) -->
+  <rect x="129" y="293" width="12" height="74" rx="2" fill="#cfe3ff"/>
+  <rect x="174" y="293" width="12" height="74" rx="2" fill="#ffe1c2"/>
+  <rect x="219" y="293" width="12" height="74" rx="2" fill="#d6d6d6"/>
+  <!-- holes -->
+  <rect x="112.5" y="292.5" width="450" height="75" fill="url(#holes)"/>
+  <rect x="112.5" y="387.5" width="450" height="75" fill="url(#holes)"/>
+  <!-- letters -->
+  <g font-size="9" fill="#777" text-anchor="middle">
+    <text x="106" y="303">a</text><text x="106" y="318">b</text><text x="106" y="333">c</text>
+    <text x="106" y="348">d</text><text x="106" y="363">e</text>
+    <text x="106" y="398">f</text><text x="106" y="413">g</text><text x="106" y="428">h</text>
+    <text x="106" y="443">i</text><text x="106" y="458">j</text>
+    <!-- row numbers: x = 120 + (n-1)*15 -->
+    <text x="120" y="284">1</text><text x="135" y="284">2</text><text x="180" y="284">5</text>
+    <text x="225" y="284">8</text><text x="255" y="284">10</text><text x="330" y="284">15</text>
+    <text x="405" y="284">20</text><text x="480" y="284">25</text><text x="555" y="284">30</text>
+  </g>
+
+  <!-- DS3231 placed in column e, rows 10-15, not wired -->
+  <rect x="247" y="290" width="91" height="74" rx="4" fill="#eef6ee" fill-opacity="0.85" stroke="#4a8a4a" stroke-dasharray="4 3"/>
+  <text x="292" y="318" font-size="11" font-weight="bold" fill="#2f6b2f" text-anchor="middle">DS3231</text>
+  <text x="292" y="332" font-size="9" fill="#2f6b2f" text-anchor="middle">not wired yet</text>
+  <g fill="#2f6b2f">
+    <circle cx="255" cy="360" r="2.5"/><circle cx="270" cy="360" r="2.5"/><circle cx="285" cy="360" r="2.5"/>
+    <circle cx="300" cy="360" r="2.5"/><circle cx="315" cy="360" r="2.5"/><circle cx="330" cy="360" r="2.5"/>
+  </g>
+
+  <!-- Resistor D2 to D5 -->
+  <line x1="135" y1="345" x2="180" y2="345" stroke="#777" stroke-width="2"/>
+  <rect x="146" y="340" width="23" height="10" rx="3" fill="#d9b98a" stroke="#8a6d3b"/>
+  <rect x="151" y="340" width="2" height="10" fill="#8b4513"/>
+  <rect x="155" y="340" width="2" height="10" fill="#222"/>
+  <rect x="159" y="340" width="2" height="10" fill="#8b4513"/>
+  <circle cx="135" cy="345" r="2.5" fill="#555"/><circle cx="180" cy="345" r="2.5" fill="#555"/>
+  <text x="157" y="337" font-size="8" fill="#555" text-anchor="middle">100 ohm</text>
+
+  <!-- Buzzer: + in A5, - in A8 -->
+  <line x1="180" y1="300" x2="194" y2="258" stroke="#777" stroke-width="2"/>
+  <line x1="225" y1="300" x2="211" y2="258" stroke="#777" stroke-width="2"/>
+  <circle cx="202.5" cy="245" r="16" fill="#222"/>
+  <circle cx="202.5" cy="245" r="4" fill="#555"/>
+  <circle cx="180" cy="300" r="2.5" fill="#555"/><circle cx="225" cy="300" r="2.5" fill="#555"/>
+  <text x="172" y="262" font-size="11" font-weight="bold" fill="#c00">+</text>
+  <text x="202.5" y="223" font-size="10" fill="#222" text-anchor="middle">buzzer</text>
+
+  <!-- ===== Touch pad TTP223 ===== -->
+  <rect x="55" y="40" width="135" height="70" rx="6" fill="#e9e4f7" stroke="#6b5ca5"/>
+  <circle cx="122" cy="68" r="16" fill="none" stroke="#6b5ca5" stroke-width="2"/>
+  <text x="122" y="56" font-size="10" fill="#4a3f7a" text-anchor="middle" dy="-18">TTP223 touch pad</text>
+  <g font-size="9" fill="#333" text-anchor="middle">
+    <text x="80" y="104">VCC</text><text x="120" y="104">GND</text><text x="160" y="104">I/O</text>
+  </g>
+
+  <!-- ===== OLED ===== -->
+  <rect x="760" y="40" width="130" height="120" rx="6" fill="#1d3557"/>
+  <rect x="772" y="58" width="106" height="62" fill="#000"/>
+  <rect x="790" y="74" width="20" height="24" rx="6" fill="#7fd3ff"/>
+  <rect x="840" y="74" width="20" height="24" rx="6" fill="#7fd3ff"/>
+  <text x="825" y="52" font-size="10" fill="#fff" text-anchor="middle">1.3" OLED SH1106</text>
+  <g font-size="9" fill="#fff" text-anchor="middle">
+    <text x="780" y="152">VCC</text><text x="810" y="152">GND</text><text x="840" y="152">SCL</text><text x="870" y="152">SDA</text>
+  </g>
+
+  <!-- ===== Arduino Nano ===== -->
+  <rect x="620" y="190" width="80" height="190" rx="4" fill="#1f6fb2"/>
+  <rect x="645" y="178" width="30" height="16" rx="2" fill="#c0c0c0"/>
+  <text x="660" y="372" font-size="10" fill="#fff" text-anchor="middle">Nano</text>
+  <text x="660" y="398" font-size="9" fill="#555" text-anchor="middle">(only used pins shown)</text>
+  <g font-size="9" fill="#fff">
+    <text x="626" y="233">D2</text><text x="626" y="263">D3</text><text x="626" y="293">GND</text>
+    <g text-anchor="end">
+      <text x="694" y="223">5V</text><text x="694" y="253">GND</text><text x="694" y="283">A5</text>
+      <text x="694" y="313">A4</text><text x="694" y="343">3V3</text>
+    </g>
+  </g>
+
+  <!-- ===== Wires (white halo underneath so crossings stay readable) ===== -->
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <!-- OLED -->
+    <path d="M780 160 V220 H700" stroke="#fff" stroke-width="7"/>
+    <path d="M780 160 V220 H700" stroke="#d62828" stroke-width="3"/>
+    <path d="M810 160 V250 H700" stroke="#fff" stroke-width="7"/>
+    <path d="M810 160 V250 H700" stroke="#222" stroke-width="3"/>
+    <path d="M840 160 V280 H700" stroke="#fff" stroke-width="7"/>
+    <path d="M840 160 V280 H700" stroke="#e9c46a" stroke-width="3"/>
+    <path d="M870 160 V310 H700" stroke="#fff" stroke-width="7"/>
+    <path d="M870 160 V310 H700" stroke="#2a6fdb" stroke-width="3"/>
+
+    <!-- Touch pad: brown VCC to 3V3, red I/O to D2, black GND to hole D8 -->
+    <path d="M80 110 V525 H730 V340 H700" stroke="#fff" stroke-width="7"/>
+    <path d="M80 110 V525 H730 V340 H700" stroke="#8b5a2b" stroke-width="3"/>
+    <path d="M160 110 V150 H605 V230 H620" stroke="#fff" stroke-width="7"/>
+    <path d="M160 110 V150 H605 V230 H620" stroke="#d62828" stroke-width="3"/>
+    <path d="M120 110 V190 H240 V330 L225 345" stroke="#fff" stroke-width="7"/>
+    <path d="M120 110 V190 H240 V330 L225 345" stroke="#222" stroke-width="3"/>
+
+    <!-- Nano D3 to hole B2 -->
+    <path d="M620 260 H590 V215 H135 V315" stroke="#fff" stroke-width="7"/>
+    <path d="M620 260 H590 V215 H135 V315" stroke="#2a9d8f" stroke-width="3"/>
+
+    <!-- Nano second GND to hole E8, along the groove -->
+    <path d="M620 290 H600 V377 H225 V360" stroke="#fff" stroke-width="7"/>
+    <path d="M620 290 H600 V377 H225 V360" stroke="#222" stroke-width="3"/>
+  </g>
+
+  <!-- wire ends -->
+  <g fill="#333">
+    <circle cx="135" cy="315" r="3"/><circle cx="225" cy="345" r="3"/><circle cx="225" cy="360" r="3"/>
+    <circle cx="700" cy="220" r="3"/><circle cx="700" cy="250" r="3"/><circle cx="700" cy="280" r="3"/>
+    <circle cx="700" cy="310" r="3"/><circle cx="700" cy="340" r="3"/>
+    <circle cx="620" cy="230" r="3"/><circle cx="620" cy="260" r="3"/><circle cx="620" cy="290" r="3"/>
+    <circle cx="80" cy="110" r="3"/><circle cx="120" cy="110" r="3"/><circle cx="160" cy="110" r="3"/>
+    <circle cx="780" cy="160" r="3"/><circle cx="810" cy="160" r="3"/><circle cx="840" cy="160" r="3"/><circle cx="870" cy="160" r="3"/>
+  </g>
+
+  <!-- wire labels -->
+  <g font-size="9" fill="#444">
+    <text x="300" y="146">red (signal): touch I/O to Nano D2</text>
+    <text x="300" y="211">Nano D3 to hole B2</text>
+    <text x="300" y="519">brown: touch VCC to Nano 3V3</text>
+    <text x="420" y="392">Nano GND to hole E8</text>
+  </g>
+
+  <!-- notes -->
+  <g font-size="11" fill="#333">
+    <text x="20" y="560" font-weight="bold">Breadboard rows used</text>
+    <text x="20" y="578">Row 2: wire from Nano D3 (B2) and one end of the 100 ohm resistor (D2)</text>
+    <text x="20" y="596">Row 5: other end of the resistor (D5) and buzzer long leg + (A5)</text>
+    <text x="20" y="614">Row 8: shared ground. Nano GND (E8), touch GND (D8), buzzer short leg (A8)</text>
+    <text x="20" y="632">Holes a-e in a row are joined. The centre groove separates a-e from f-j.</text>
+  </g>
+
+  <!-- legend -->
+  <g font-size="10" fill="#333">
+    <text x="740" y="430" font-weight="bold">Wire colours</text>
+    <line x1="740" y1="446" x2="765" y2="446" stroke="#d62828" stroke-width="3"/><text x="772" y="449">OLED VCC / touch I/O</text>
+    <line x1="740" y1="464" x2="765" y2="464" stroke="#222" stroke-width="3"/><text x="772" y="467">GND</text>
+    <line x1="740" y1="482" x2="765" y2="482" stroke="#8b5a2b" stroke-width="3"/><text x="772" y="485">touch VCC (3V3)</text>
+    <line x1="740" y1="500" x2="765" y2="500" stroke="#e9c46a" stroke-width="3"/><text x="772" y="503">SCL (A5)</text>
+    <line x1="740" y1="518" x2="765" y2="518" stroke="#2a6fdb" stroke-width="3"/><text x="772" y="521">SDA (A4)</text>
+    <line x1="740" y1="536" x2="765" y2="536" stroke="#2a9d8f" stroke-width="3"/><text x="772" y="539">buzzer signal (D3)</text>
+    <text x="740" y="560" font-size="9" fill="#666">Touch pad colours match my real wires.</text>
+    <text x="740" y="573" font-size="9" fill="#666">Other colours are by function.</text>
+  </g>
+</svg>
